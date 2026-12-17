@@ -1,1 +1,1 @@
-# dns-allowlist
+# dns-lists
