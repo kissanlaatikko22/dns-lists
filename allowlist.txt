@@ -1,0 +1,93 @@
+||mqtt.2030.ltsapis.goog^$important
+||wpad.aalto.fi^$important
+||artditement.info^
+||https://artditement.info^$important
+@@||reddit.com^
+@@||hel.fi^
+||mask-api.icloud.com^
+||mask.icloud.com^
+||mask-h2.icloud.com^
+||dnsotls-ds.metric.gstatic.com^ 
+||encrypted-tbn0.gstatic.com^
+||encrypted-tbn2.gstatic.com^
+||mtalk.google.com^
+||metric.gstatic.com^
+||chart.apis.google.com^
+||cse.google.com^
+||encrypted-tbn1.gstatic.com^
+||@@www.gstatic.com
+||@@fonts.gstatic.com^
+||ogs.google.com^
+||ssl.gstatic.com^
+||aa.google.com^
+||encrypted-tbn3.gstatic.com^
+||pki-goog.l.google.com^
+||signaler-pa.clients6.google.com^
+||addons-pa.clients6.google.com^
+||apis.google.com^
+||0.client-channel.google.com^
+||clients2.google.com^ 
+@@||kliniq17.dyndns.org^
+@@||kliniq8.dyndns.org^
+@@||p2kliniq81.dyndns.org^
+#@@||7caa2.v.fwmrm.net
+#@@||freewheel-jitt.sanoma.fi^
+@@||challenges.cloudflare.com^
+@@||collector.viki.io
+@@||tvportal.nelonenmedia.fi
+@@||nm-ovp.nelonenmedia.fi^
+@@||nm-services.nelonenmedia.fi^
+@@||nm-stream.nelonenmedia.fi^
+@@||fwmrm.net^$ctag=device_tv
+@@||a2d.tv^
+@@||batch.com^
+@@||quad9.net^
+@@||rentle.store^
+@@||instagram.com^
+@@||maxmind.com^
+@@||app.ecwid.com
+! ==== Microsoft 365 (Teams / Outlook / OneNote / SharePoint / Auth) ====
+@@||teams.microsoft.com^
+@@||*.teams.microsoft.com^
+@@||graph.microsoft.com^
+@@||outlook.office.com^
+@@||outlook.office365.com^
+@@||*.sharepoint.com^
+@@||login.microsoftonline.com^
+@@||*.msedge.net^
+@@||*.onenote.com^
+@@||*.office.com^
+@@||*.live.com^
+! ==== Chrome / Google dependencies commonly used by apps ====
+@@||accounts.google.com^
+@@||*.gstatic.com^
+@@||*.googleapis.com^
+@@||*.googleusercontent.com^
+@@||nvidia.com^
+! ==== Vikiä varten
+@@||cdn.privacy-mgmt.com^
+@@||android.apis.google.com^
+! === iQIYI:tä varten
+@@||policy.video.iqiyi.com
+@@||msga.cupid.iqiyi.com
+@@||t7z.cupid.iqiyi.com
+! === Reititintä varten
+@@||api.ipify.org
+! === Proton VPN
+@@||protonvpn.com^
+@@||vpn-api.proton.me
+! === SOME
+@@||instagram.com^
+@@cdninstagram.com^
+@@||jensenhughes.com^
+@@||elisa.fi^
+@@||kiilto.fi^
+! === RUUTU
+@@||sanoma.cdn-v3.conductrics.com
+! === NEST
+@@||apis.google.com^
+!=== NOrdpool
+@@||nordpool.online^
+||242.2babes.com^
+||js.onaxioms.com^
+||fi.stripchatcam.com^
